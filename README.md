@@ -1,37 +1,48 @@
-E-Commerce Website
+#  E-Commerce Website
 
-1. Overview
+##  Overview
+A full-stack e-commerce web application that allows users to browse products, manage cart and wishlist, and perform purchases with a seamless and responsive UI.
 
-A full-stack e-commerce platform with modern UI/UX inspired by Amazon, allowing users to browse products, manage cart & wishlist, and complete purchases.
+---
 
-2. Features
+##  Features
+- Add to Cart functionality  
+- Wishlist feature  
+- Buy Now option  
+- Quantity control for products  
+- Subtotal calculation  
+- Responsive design  
+- Amazon-like cart and wishlist UI  
 
-Add to Cart & Wishlist 
+---
 
-Buy Now functionality
+##  Tech Stack
+- Java (Spring Boot)  
+- Angular  
+- MySQL  
 
-Quantity control & subtotal calculation
+---
 
-Responsive design
+##  Backend
+- RESTful APIs built using Spring Boot  
+- CRUD operations for products and users  
+- Database integration with MySQL  
 
-Amazon-like cart and wishlist UI
+---
 
-3. Tech Stack
+##  Frontend
+- Angular-based dynamic UI  
+- Responsive design for all devices  
+- Interactive components  
 
-Java (Spring Boot)
+---
 
-Angular
+## Future Improvements
+- Payment gateway integration  
+- Order tracking system  
+- Admin dashboard  
 
-MySQL
+---
 
-4. Backend
-
-RESTful APIs using Spring Boot
-
-Database integration with MySQL
-
-5. Frontend
-
-Angular-based UI
-
-Responsive and dynamic components
+##  Acknowledgement
+Inspired by modern e-commerce platforms like Amazon.
